@@ -1,5 +1,5 @@
 <!-- Markdown -->
-[TOC]
+[[TOC]]
 
 ## @ComponentScan
 
