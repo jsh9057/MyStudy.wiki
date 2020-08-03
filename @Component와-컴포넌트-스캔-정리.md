@@ -1,4 +1,5 @@
-[[_TOC_]]
+* auto-gen TOC:
+{:toc}
 
 ## @ComponentScan
 
