@@ -1,4 +1,4 @@
-[블로그 링크](https://in-intuition.tistory.com/20)
+[블로그 링크](https://in-intuition.tistory.com/20){: target="_blank"}
 
 ## @ComponentScan
 
