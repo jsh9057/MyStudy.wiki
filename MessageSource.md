@@ -61,7 +61,7 @@ Locale 을 KOREA로 설정 해 줍니다.
 
 Locale 을 Default로 설정 해 줍니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b79e4477-09b6-4459-99e8-a826cba202b3/Untitled.png)
+![ms1](https://user-images.githubusercontent.com/31503178/141964161-671636bd-1ee2-457b-86bc-025d02aa7f3c.png)
 
 둘 다 한글로 출력이 됩니다. 원래 하나는 영문으로 출력을 기대했으나, Locale.getDefault() 는 현재 OS의 Default값을 가져온다고 합니다...
 
@@ -90,7 +90,7 @@ public class Demospring51Application {
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/40b45265-6c42-4ddb-a244-0f662f2cac86/Untitled.png)
+![ms2](https://user-images.githubusercontent.com/31503178/141964164-d7733d46-2a53-41ba-9aab-df4de301de92.png)
 
 이걸 조금 더 이용해서 바꿔 보겠습니다.
 
@@ -137,7 +137,7 @@ public class Demospring51Application {
 
 그리고 이 메시지를 캐시하는 시간을 최대 3초로 설정하여 다시 읽도록 하였습니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/68bcfd9e-8acd-43d4-8857-955f8a317bfd/Untitled.png)
+![ms3](https://user-images.githubusercontent.com/31503178/141964165-0f092c30-f4da-41f1-9546-955a6a88c15f.png)
 
 Reloadable 한 Resource Bundle MessageSource 이기 때문에,
 
@@ -149,6 +149,6 @@ greeting=안녕,반갑습니다. {0}
 
 그리고 프로젝트를 빌드해주면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/92a9b6e6-30a8-44dc-9821-9447bcd0d1ec/Untitled.png)
+![ms4](https://user-images.githubusercontent.com/31503178/141964168-cb05da93-4c56-418d-9e19-98aa0093c105.png)
 
 이렇게 운영중에 메시지를 바꿀 수 도있습니다.
