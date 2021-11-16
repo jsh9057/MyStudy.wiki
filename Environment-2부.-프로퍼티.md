@@ -14,7 +14,7 @@ Environment가 제공하는 두 번째 기능인 프로퍼티에 대해 알아�
 
  
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4c6e413c-7c72-4ad1-abd9-4c5b53f723eb/Untitled.png)
+![pro1](https://user-images.githubusercontent.com/31503178/141949257-26d8ca5c-ebf3-4108-af57-0aefd9f0e962.png)
 
 VM options에
 
@@ -62,7 +62,7 @@ System.out.println(environment.getProperty("app.name"));
 System.out.println(environment.getProperty("app.about"));
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/67b1d347-545d-40ba-b404-07e3a3395cb3/Untitled.png)
+![pro2](https://user-images.githubusercontent.com/31503178/141949264-17a8a586-0b6c-49ea-a31a-94c3aff0237f.png)
 
 ### 프로퍼티 확인2.
 
@@ -92,7 +92,7 @@ public class AppRunner implements ApplicationRunner {
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/88c9944e-9fff-4a76-a80d-a86513eee6a2/Untitled.png)
+![pro3](https://user-images.githubusercontent.com/31503178/141949260-56e57ae5-e452-49a1-be10-4c8addb7a556.png)
 
 ### VM options VS .properties 파일
 
@@ -115,6 +115,6 @@ Environment environment = ctx.getEnvironment();
 System.out.println(environment.getProperty("app.name"));
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a7181a6f-808e-4bed-bcb7-e34bb322b186/Untitled.png)
+![pro4](https://user-images.githubusercontent.com/31503178/141949259-459220d0-9962-4c30-a900-7604d5f071e1.png)
 
 VM options의 우선순위가 더 높은걸 확인할 수 있습니다.
