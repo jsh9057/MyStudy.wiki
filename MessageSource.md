@@ -53,11 +53,11 @@ public class AppRunner implements ApplicationRunner {
 }
 ```
 
-`messageSource.getMessage("greeting",new String[]{"JeongSh"},Locale.*KOREA*`
+`messageSource.getMessage("greeting",new String[]{"JeongSh"},Locale.KOREA`
 
 Locale 을 KOREA로 설정 해 줍니다.
 
-`messageSource.getMessage("greeting",new String[]{"JeongSh"}, Locale.*getDefault*())`
+`messageSource.getMessage("greeting",new String[]{"JeongSh"}, Locale.getDefault())`
 
 Locale 을 Default로 설정 해 줍니다.
 
